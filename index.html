@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Electric Car Store</title>
+    <link rel="stylesheet" href="./assets/css/estilo.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Icons"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- NAV -->
+      <nav class="nav">
+        <div class="logo">
+          <span class="material-icons">electric_car</span> Electric Cars
+        </div>
+        <div class="menu">
+          <a href="#">Inicio</a>
+          <a href="#">Catálogo</a>
+          <a href="#">Ofertas</a>
+          <a href="#">Contacto</a>
+        </div>
+        <div class="social">
+          <a href="#"><span class="material-icons">facebook</span></a>
+        </div>
+        <!-- menú hamburguesa solo en mobile -->
+        <div class="hamburger">
+          <span class="material-icons">menu</span>
+        </div>
+      </nav>
+
+      <!-- FILTERS (como barra superior en desktop) -->
+      <aside class="filters">
+        <label for="orden">Ordenar por:</label>
+        <select id="orden">
+          <option>Precio</option>
+          <option>Más nuevos</option>
+          <option>Más vendidos</option>
+        </select>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="main">
+        <div class="products">
+          <div class="card">
+            <img src="./assets/img/auto1.jpeg" alt="Auto 1" />
+            <h4>Model: City Car</h4>
+            <button>Ver más</button>
+          </div>
+          <div class="card">
+            <img src="assets/img/auto2.jpeg" alt="Auto 2" />
+            <h4>Model: City Car</h4>
+            <button>Ver más</button>
+          </div>
+          <div class="card">
+            <img src="./assets/img/auto3.jpeg" alt="Auto 3" />
+            <h4>Model: City Car</h4>
+            <button>Ver más</button>
+          </div>
+          <div class="card">
+            <img src="./assets/img/auto4.jpeg" alt="Auto 4" />
+            <h4>Model: City Car</h4>
+            <button>Ver más</button>
+          </div>
+        </div>
+      </main>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <p>© 2025 Electric Car Store</p>
+        <div class="social-footer">
+          <a href="#"><span class="material-icons">facebook</span></a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
